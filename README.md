@@ -12,12 +12,24 @@ I design and engineer products end to end. At [Dashverse](https://dashverse.ai) 
 
 ## More Mac things
 
-| | |
-|---|---|
-| **[Overlyric](https://github.com/mohdzaryab/overlyric)** | Floating, synced lyrics on your Mac screen. I contributed per-song timing nudges, a romanized-lyrics preference and multi-monitor dragging upstream, and my fork adds lyrics for YouTube playing in Chrome. |
-| **Reword** | Select text anywhere, hit <kbd>⌃⌥R</kbd>, and Claude streams a rewrite that pastes back over your selection. Built on the Claude Agent SDK. |
-| **Daybar** | A calendar that lives in the menu bar: next meeting at a glance, one-click Join, world clocks with time travel, and full-screen alerts. |
-| **Clipbar** | Clipboard history in a floating panel on <kbd>⇧⌘V</kbd>, with keyboard-first search and auto-paste. |
+<table>
+  <tr>
+    <td><b><a href="https://github.com/mohdzaryab/overlyric">Overlyric</a></b></td>
+    <td>Floating, synced lyrics on your Mac screen. I contributed per-song timing nudges, a romanized-lyrics preference and multi-monitor dragging upstream, and my fork adds lyrics for YouTube playing in Chrome.</td>
+  </tr>
+  <tr>
+    <td><b>Reword</b></td>
+    <td>Select text anywhere, hit <kbd>⌃⌥R</kbd>, and Claude streams a rewrite that pastes back over your selection. Built on the Claude Agent SDK.</td>
+  </tr>
+  <tr>
+    <td><b>Daybar</b></td>
+    <td>A calendar that lives in the menu bar: next meeting at a glance, one-click Join, world clocks with time travel, and full-screen alerts.</td>
+  </tr>
+  <tr>
+    <td><b>Clipbar</b></td>
+    <td>Clipboard history in a floating panel on <kbd>⇧⌘V</kbd>, with keyboard-first search and auto-paste.</td>
+  </tr>
+</table>
 
 Reword, Daybar and Clipbar are not public yet.
 
