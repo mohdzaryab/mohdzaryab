@@ -10,13 +10,17 @@ I design and engineer products end to end. At [Dashverse](https://dashverse.ai) 
 
 [Source](https://github.com/mohdzaryab/looksee) · [Download for macOS](https://github.com/mohdzaryab/looksee/releases/latest)
 
+## Perch
+
+<a href="https://github.com/mohdzaryab/perch"><img src="assets/perch.gif" width="100%" alt="Perch demo: an island opens from the notch, takes four files, shrinks to a count beside the notch, and reopens"></a>
+
+**A file shelf that lives in the notch.** Start dragging a file and an island opens to hold it. It waits as a small count beside the notch while you switch apps or spaces, then hands the files back when you drag them out.
+
+[Source](https://github.com/mohdzaryab/perch)
+
 ## More Mac things
 
 <table>
-  <tr>
-    <td><b><a href="https://github.com/mohdzaryab/perch">Perch</a></b></td>
-    <td>A file shelf that lives in the notch. Start dragging a file and an island opens to hold it; drag it back out in another app or space.</td>
-  </tr>
   <tr>
     <td><b><a href="https://github.com/mohdzaryab/overlyric">Overlyric</a></b></td>
     <td>Floating, synced lyrics on your Mac screen. I contributed per-song timing nudges, a romanized-lyrics preference and multi-monitor dragging upstream, and my fork adds lyrics for YouTube playing in Chrome.</td>
