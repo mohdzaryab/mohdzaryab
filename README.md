@@ -16,7 +16,7 @@ I design and engineer products end to end. At [Dashverse](https://dashverse.ai) 
 
 **A file shelf that lives in the notch.** Start dragging a file and an island opens to hold it. It waits as a small count beside the notch while you switch apps or spaces, then hands the files back when you drag them out.
 
-[Source](https://github.com/mohdzaryab/perch)
+[Source](https://github.com/mohdzaryab/perch) · [Download for macOS](https://github.com/mohdzaryab/perch/releases/latest)
 
 ## More Mac things
 
