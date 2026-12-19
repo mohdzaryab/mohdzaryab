@@ -14,6 +14,10 @@ I design and engineer products end to end. At [Dashverse](https://dashverse.ai) 
 
 <table>
   <tr>
+    <td><b><a href="https://github.com/mohdzaryab/perch">Perch</a></b></td>
+    <td>A file shelf that lives in the notch. Start dragging a file and an island opens to hold it; drag it back out in another app or space.</td>
+  </tr>
+  <tr>
     <td><b><a href="https://github.com/mohdzaryab/overlyric">Overlyric</a></b></td>
     <td>Floating, synced lyrics on your Mac screen. I contributed per-song timing nudges, a romanized-lyrics preference and multi-monitor dragging upstream, and my fork adds lyrics for YouTube playing in Chrome.</td>
   </tr>
